@@ -1,9 +1,9 @@
 Welcome to the python wiki!
 
-安装环境
-python 3.6.0
-安装tensorflow pip install tensorflow
-安装完成后import temsorflow报错
+安装环境<br/>
+python 3.6.0<br/>
+安装tensorflow pip install tensorflow<br/>
+安装完成后import temsorflow报错<br/>
 ```txt
  import tensorflow as tf
 Traceback (most recent call last):
@@ -18,15 +18,14 @@ Traceback (most recent call last):
     from google.protobuf.pyext import _message
 ImportError: DLL load failed: 找不到指定的程序。
 ```
-解决办法：
-pip install protobuf==3.6.0
-原因：在自动安装了tensorflow时， protobuf安装的是最新版本3.6.1， 出现了不兼容的问题。
-更换为 protobuf 3.6.0即可
-
-安装pygame
-直接安装pip install pygame
-安装出错
-需要先下载wheel文件再安装，对于直接pip安装出错的都可以使用这种方式
-下载wheel网站LFD:https://www.lfd.uci.edu/~gohlke/pythonlibs/
-直接搜索python下载对应版本的whl文件
+解决办法：<br/>
+pip install protobuf==3.6.0<br/>
+原因：在自动安装了tensorflow时， protobuf安装的是最新版本3.6.1， 出现了不兼容的问题。<br/>
+更换为 protobuf 3.6.0即可<br/>
+安装pygame<br/>
+直接安装pip install pygame<br/>
+安装出错<br/>
+需要先下载wheel文件再安装，对于直接pip安装出错的都可以使用这种方式<br/>
+下载wheel网站LFD: https://www.lfd.uci.edu/~gohlke/pythonlibs/<br/>
+直接搜索python下载对应版本的whl文件<br/>
 然后再批评安装需要加上下载后的路径 pip install d:\download\pygame-1.9.4-cp36-cp36m-win_amd64.whl
