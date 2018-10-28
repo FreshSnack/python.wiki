@@ -28,4 +28,7 @@ pip install protobuf==3.6.0<br/>
 需要先下载wheel文件再安装，对于直接pip安装出错的都可以使用这种方式<br/>
 下载wheel网站LFD: https://www.lfd.uci.edu/~gohlke/pythonlibs/<br/>
 直接搜索python下载对应版本的whl文件<br/>
-然后再批评安装需要加上下载后的路径 pip install d:\download\pygame-1.9.4-cp36-cp36m-win_amd64.whl
+然后再批评安装需要加上下载后的路径 
+```cmd
+pip install d:\download\pygame-1.9.4-cp36-cp36m-win_amd64.whl
+```
